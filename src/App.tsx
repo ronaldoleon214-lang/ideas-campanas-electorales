@@ -31,16 +31,11 @@ export function App() {
       <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
           <a href="#inicio" className="flex items-center gap-3">
-            <div className="flex h-10 items-center gap-2.5 rounded-xl bg-[#0F172A] px-3.5 text-white shadow-xs">
-              <img
-                src="/logo-ideas.png"
-                alt="Ideas Disruptivas"
-                className="h-6 w-6 object-contain brightness-0 invert"
-              />
+            <div className="flex h-11 items-center rounded-xl bg-[#0F172A] px-3.5 text-white shadow-xs">
               <img
                 src="/logo-ideas-wordmark.png"
                 alt="Ideas Disruptivas - innovación para la vida"
-                className="h-6 w-auto object-contain brightness-0 invert"
+                className="h-7 w-auto object-contain brightness-0 invert"
               />
             </div>
             <div className="hidden sm:block">
@@ -218,13 +213,10 @@ export function App() {
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-3">
             <img
-              src="/logo-ideas.png"
+              src="/logo-ideas-wordmark.png"
               alt="Ideas Disruptivas"
-              className="h-6 w-6 object-contain brightness-0 invert"
+              className="h-6 w-auto object-contain brightness-0 invert"
             />
-            <span className="font-semibold text-white">
-              Ideas Disruptivas
-            </span>
             <span className="hidden text-[#475569] sm:inline">·</span>
             <span>
               Agente de Orientación para Campañas Políticas.

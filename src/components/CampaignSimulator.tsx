@@ -330,12 +330,8 @@ export function CampaignSimulator({ externalQuery }: CampaignSimulatorProps) {
             <div className="border-b border-[#1E293B] border-t-4 border-t-[#10B981] bg-[#0F172A] px-4 py-3.5 text-white sm:px-5">
               <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#10B981] p-1.5">
-                    <img
-                      src="/logo-ideas.png"
-                      alt="Ideas Disruptivas"
-                      className="h-full w-full object-contain brightness-0 invert"
-                    />
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#10B981] font-display text-xs font-extrabold text-white">
+                    ID
                   </div>
                   <div>
                     <p className="text-sm font-bold leading-tight">
