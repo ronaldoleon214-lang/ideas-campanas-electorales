@@ -299,7 +299,7 @@ export function CampaignSimulator({ externalQuery }: CampaignSimulatorProps) {
                         >
                           {item.category}
                         </span>
-                        <span className="mt-0.5 block truncate text-xs font-semibold sm:text-[13px]">
+                        <span className="mt-0.5 block line-clamp-2 text-xs font-semibold leading-snug sm:truncate sm:text-[13px]">
                           {item.shortLabel}
                         </span>
                       </div>
@@ -326,18 +326,18 @@ export function CampaignSimulator({ externalQuery }: CampaignSimulatorProps) {
           </div>
 
           {/* Right panel: Chat */}
-          <div className="flex h-[500px] flex-col overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-md sm:h-[540px] lg:col-span-8 lg:h-[560px]">
-            <div className="border-b border-[#1E293B] border-t-4 border-t-[#10B981] bg-[#0F172A] px-4 py-3.5 text-white sm:px-5">
-              <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+          <div className="flex h-[460px] flex-col overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-md sm:h-[540px] lg:col-span-8 lg:h-[560px]">
+            <div className="border-b border-[#1E293B] border-t-4 border-t-[#10B981] bg-[#0F172A] px-3.5 py-3 text-white sm:px-5 sm:py-3.5">
+              <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#10B981] font-display text-xs font-extrabold text-white">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#10B981] font-display text-xs font-extrabold text-white sm:h-9 sm:w-9">
                     ID
                   </div>
                   <div>
-                    <p className="text-sm font-bold leading-tight">
+                    <p className="text-xs font-bold leading-tight sm:text-sm">
                       Agente Guía de Campañas
                     </p>
-                    <p className="flex items-center gap-1.5 text-[11px] text-[#94A3B8]">
+                    <p className="flex items-center gap-1.5 text-[10px] text-[#94A3B8] sm:text-[11px]">
                       <span className="h-2 w-2 rounded-full bg-[#34D399]" />
                       En línea · {profile}
                     </p>
@@ -350,7 +350,7 @@ export function CampaignSimulator({ externalQuery }: CampaignSimulatorProps) {
                       key={p}
                       type="button"
                       onClick={() => switchProfile(p)}
-                      className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                      className={`rounded-md px-2 py-1 text-[10px] font-semibold transition-colors sm:px-2.5 sm:text-[11px] ${
                         profile === p
                           ? "bg-[#10B981] text-white"
                           : "text-[#94A3B8] hover:text-white"

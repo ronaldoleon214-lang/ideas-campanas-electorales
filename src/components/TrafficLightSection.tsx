@@ -69,7 +69,7 @@ export function TrafficLightSection() {
                   </span>
                 </div>
 
-                <ul className="space-y-3 p-6">
+                <ul className="space-y-3 p-4 sm:p-6">
                   {group.items.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <Icon

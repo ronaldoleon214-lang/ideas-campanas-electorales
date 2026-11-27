@@ -26,16 +26,16 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-[#0F172A]">
+    <div className="min-h-screen overflow-x-hidden bg-white text-[#0F172A]">
       {/* Compact Ideas Disruptivas Header */}
       <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-          <a href="#inicio" className="flex items-center gap-3">
-            <div className="flex h-11 items-center rounded-xl bg-[#0F172A] px-3.5 text-white shadow-xs">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:px-6 sm:py-3.5 lg:px-8">
+          <a href="#inicio" className="flex min-w-0 items-center gap-3">
+            <div className="flex h-9 shrink-0 items-center rounded-xl bg-[#0F172A] px-2.5 text-white shadow-xs sm:h-11 sm:px-3.5">
               <img
                 src="/logo-ideas-wordmark.png"
                 alt="Ideas Disruptivas - innovación para la vida"
-                className="h-7 w-auto object-contain brightness-0 invert"
+                className="h-5 w-auto object-contain brightness-0 invert sm:h-7"
               />
             </div>
             <div className="hidden sm:block">
@@ -59,9 +59,9 @@ export function App() {
 
           <a
             href="#agente"
-            className="inline-flex items-center gap-1.5 rounded-lg bg-[#10B981] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#059669]"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[#10B981] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#059669] sm:px-4 sm:text-xs"
           >
-            <span>Consultar Ahora</span>
+            <span>Consultar</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </a>
         </div>
@@ -71,7 +71,7 @@ export function App() {
         {/* Visual 2-Column Hero with Full-Bleed Backdrop + Featured Photo Card */}
         <section
           id="inicio"
-          className="relative overflow-hidden bg-[#0F172A] py-10 text-white sm:py-14"
+          className="relative overflow-hidden bg-[#0F172A] py-8 text-white sm:py-12 lg:py-14"
         >
           <img
             src="/images/urnas-campanas.jpg"
@@ -82,7 +82,7 @@ export function App() {
           <div className="pointer-events-none absolute right-0 bottom-0 left-0 h-1 bg-gradient-to-r from-[#10B981] via-[#2DD4BF] to-[#10B981]" />
 
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
               {/* Left: Headline + Search */}
               <div className="text-center lg:col-span-6 lg:text-left">
                 <span className="inline-flex items-center rounded-full border border-[#10B981]/40 bg-[#10B981]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#34D399]">
@@ -153,16 +153,16 @@ export function App() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/20 to-transparent" />
 
-                    <div className="absolute right-4 bottom-4 left-4 rounded-2xl border border-white/15 bg-[#0F172A]/90 p-4 backdrop-blur-md">
-                      <div className="flex items-center justify-between gap-2">
+                    <div className="absolute right-3 bottom-3 left-3 rounded-xl border border-white/15 bg-[#0F172A]/90 p-3 backdrop-blur-md sm:right-4 sm:bottom-4 sm:left-4 sm:rounded-2xl sm:p-4">
+                      <div className="flex flex-wrap items-center justify-between gap-1.5">
                         <span className="rounded bg-[#10B981] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
                           Verificación Previa
                         </span>
-                        <span className="text-[11px] font-medium text-[#94A3B8]">
+                        <span className="text-[10px] font-medium text-[#94A3B8] sm:text-[11px]">
                           LGIPE · Fiscalización · Redes
                         </span>
                       </div>
-                      <p className="mt-1.5 text-sm font-bold text-white">
+                      <p className="mt-1.5 text-xs font-bold text-white sm:text-sm">
                         “¿Puedo pautar este video en Meta o grabar en un evento público?”
                       </p>
                     </div>
