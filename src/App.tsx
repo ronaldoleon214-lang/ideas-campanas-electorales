@@ -1,8 +1,8 @@
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import { Search, ArrowRight, CheckCircle2, Calendar, ShieldAlert } from "lucide-react";
 import { CampaignTimelineStrip } from "./components/CampaignTimelineStrip";
-import { CampaignSimulator } from "./components/CampaignSimulator";
 import { TrafficLightSection } from "./components/TrafficLightSection";
+import { askChatWidget } from "./lib/chatWidget";
 
 const QUICK_PROMPTS = [
   "¿Qué contenido NO puedo subir?",
@@ -12,17 +12,17 @@ const QUICK_PROMPTS = [
 
 export function App() {
   const [heroQuery, setHeroQuery] = useState("");
-  const [dispatchedQuery, setDispatchedQuery] = useState<{
-    text: string;
-    id: number;
-  } | null>(null);
 
   const launchQuery = (text: string) => {
     const trimmed = text.trim();
     if (!trimmed) return;
-    setDispatchedQuery({ text: trimmed, id: Date.now() });
     setHeroQuery("");
-    document.getElementById("agente")?.scrollIntoView({ behavior: "smooth" });
+    void askChatWidget(trimmed);
+  };
+
+  const openChat = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    window.leadConnector?.chatWidget?.openWidget?.();
   };
 
   return (
@@ -49,7 +49,7 @@ export function App() {
           </a>
 
           <nav className="hidden items-center gap-6 text-sm font-medium text-[#475569] md:flex">
-            <a href="#agente" className="hover:text-[#059669]">
+            <a href="#chat" onClick={openChat} className="hover:text-[#059669]">
               Agente en Vivo
             </a>
             <a href="#semaforo" className="hover:text-[#059669]">
@@ -58,7 +58,8 @@ export function App() {
           </nav>
 
           <a
-            href="#agente"
+            href="#chat"
+            onClick={openChat}
             className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[#10B981] px-3 py-2 text-[11px] font-semibold text-white transition-colors hover:bg-[#059669] sm:px-4 sm:text-xs"
           >
             <span>Consultar</span>
@@ -204,7 +205,6 @@ export function App() {
         </section>
 
         <CampaignTimelineStrip onSelectPhase={launchQuery} />
-        <CampaignSimulator externalQuery={dispatchedQuery} />
         <TrafficLightSection />
       </main>
 
